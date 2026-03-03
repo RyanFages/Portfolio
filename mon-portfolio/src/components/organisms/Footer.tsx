@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { SiGithub, SiX } from "react-icons/si";
+import { SiGithub } from "react-icons/si";
 import { FaLinkedinIn } from "react-icons/fa";
 
 export default function Footer() {
@@ -10,8 +10,6 @@ export default function Footer() {
                     © {new Date().getFullYear()} Ryan FAGES. Tous droits
                     réservés.
                 </p>
-
-                {/* Liens Réseaux Sociaux avec Simple Icons */}
                 <div className="flex gap-6 text-gray-500">
                     <Link
                         href="https://github.com/RyanFages"
@@ -22,25 +20,14 @@ export default function Footer() {
                     >
                         <SiGithub className="w-5 h-5" />
                     </Link>
-
                     <Link
-                        href="https://linkedin.com/in/TonProfil"
+                        href="https://www.linkedin.com/in/ryan-fages/"
                         target="_blank"
                         rel="noopener noreferrer"
                         aria-label="Mon profil LinkedIn"
                         className="hover:text-blue-600 transition-colors duration-200"
                     >
                         <FaLinkedinIn className="w-5 h-5" />
-                    </Link>
-
-                    <Link
-                        href="https://twitter.com/TonProfil"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        aria-label="Mon profil X (Twitter)"
-                        className="hover:text-gray-900 transition-colors duration-200"
-                    >
-                        <SiX className="w-5 h-5" />
                     </Link>
                 </div>
             </div>
