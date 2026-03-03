@@ -11,7 +11,7 @@ interface ProjectCardProps {
 export default function ProjectCard({ slug, title, shortDescription, imageUrl }: ProjectCardProps) {
   return (
     <Link 
-      href={`/projets/${slug}`} 
+      href={`/projects/${slug}`}
       className="group flex flex-col bg-white rounded-2xl border border-gray-100 shadow-sm hover:shadow-md transition-all duration-200 overflow-hidden"
     >
       {/* Conteneur de l'image */}

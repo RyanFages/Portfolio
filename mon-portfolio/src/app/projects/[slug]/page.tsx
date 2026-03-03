@@ -6,16 +6,16 @@ import { SiGithub } from "react-icons/si";
 import { projectsData } from '../../../data/projects';
 import Badge from '../../../components/atoms/Badge';
 
-export default function ProjectDetailsPage({ params }: { params: { slug: string } }) {
-  const project = projectsData.find((p) => p.slug === params.slug);
-
+export default async function ProjectDetailsPage({ params }: { params: Promise<{ slug: string }> }) {  
+  const { slug } = await params; 
+  const project = projectsData.find((p) => p.slug === slug);
   if (!project) {
     notFound();
   }
 
   return (
     <div className="max-w-4xl mx-auto px-4 py-12">
-      <Link href="/projets" className="inline-flex items-center gap-2 text-gray-500 hover:text-blue-600 mb-8 transition-colors">
+      <Link href="/projects" className="inline-flex items-center gap-2 text-gray-500 hover:text-blue-600 mb-8 transition-colors">
         <ArrowLeft className="w-4 h-4" />
         Retour aux projets
       </Link>
@@ -27,7 +27,7 @@ export default function ProjectDetailsPage({ params }: { params: { slug: string 
           ))}
         </div>
       </div>
-      <div className="relative w-full h-[400px] sm:h-[500px] rounded-2xl overflow-hidden mb-10 shadow-lg">
+      <div className="relative w-full h-100 sm:h-125 rounded-2xl overflow-hidden mb-10 shadow-lg">
         <Image 
           src={project.imageUrl} 
           alt={`Aperçu du projet ${project.title}`} 
