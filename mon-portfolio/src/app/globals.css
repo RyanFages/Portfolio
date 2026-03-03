@@ -1,14 +1,10 @@
 @import "tailwindcss";
 
-/* --- MASQUER LA SCROLLBAR GLOBALEMENT --- */
-
-/* Pour Firefox, IE et Edge */
 html, body {
-  -ms-overflow-style: none;  /* IE et Edge */
-  scrollbar-width: none;     /* Firefox */
+  -ms-overflow-style: none;
+  scrollbar-width: none;
 }
 
-/* Pour Chrome, Safari et Opera */
 html::-webkit-scrollbar, body::-webkit-scrollbar {
   display: none;
 }

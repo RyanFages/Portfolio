@@ -1,5 +1,5 @@
-// src/components/organisms/Header.tsx
 import Link from 'next/link';
+import Logo from '../../components/atoms/Logo';
 
 export default function Header() {
   return (
@@ -7,12 +7,9 @@ export default function Header() {
       <div className="max-w-5xl mx-auto px-4 py-4 flex justify-between items-center">
         
         {/* Logo Placeholder + Nom */}
-        <Link href="/" className="flex items-center gap-3 text-xl font-bold text-gray-900 tracking-tight">
-          <div className="w-8 h-8 bg-blue-100 rounded-md flex items-center justify-center text-blue-600 text-sm">
-            {/* Remplace ce div par le composant <Image /> de Next.js quand tu auras ton vrai logo */}
-            🚀
-          </div>
-          <span>FAGES Ryan<span className="text-blue-600">.</span></span>
+        <Link href="/" className="flex items-center gap-3 text-xl font-bold text-gray-900 tracking-tight group">
+          <Logo className="w-8 h-8 text-blue-600" />
+          <span>Ryan FAGES<span className="text-blue-600">.</span></span>
         </Link>
 
         {/* Navigation */}

@@ -1,4 +1,3 @@
-// src/components/organisms/Footer.tsx
 import Link from "next/link";
 import { SiGithub, SiX } from "react-icons/si";
 import { FaLinkedinIn } from "react-icons/fa";
@@ -8,7 +7,7 @@ export default function Footer() {
         <footer className="w-full border-t border-gray-100 bg-gray-50 mt-auto">
             <div className="max-w-5xl mx-auto px-4 py-8 flex flex-col md:flex-row justify-between items-center gap-4">
                 <p className="text-sm text-gray-500">
-                    © {new Date().getFullYear()} FAGES Ryan. Tous droits
+                    © {new Date().getFullYear()} Ryan.FAGES. Tous droits
                     réservés.
                 </p>
 

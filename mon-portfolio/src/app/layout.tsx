@@ -1,4 +1,3 @@
-// src/app/layout.tsx
 import type { Metadata } from "next";
 import { Inter } from "next/font/google";
 import { Analytics } from '@vercel/analytics/next';
@@ -25,7 +24,6 @@ export default function RootLayout({
         <main className="flex-grow">
           {children}
         </main>
-
         <Footer />
         <Analytics />
       </body>
